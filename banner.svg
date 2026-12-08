@@ -1,0 +1,56 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#111936"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="90" x2="720" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" stroke="url(#borderGlow)" stroke-width="1.5"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="1040" cy="60" r="140" fill="#06B6D4" fill-opacity="0.08"/>
+  <circle cx="160" cy="220" r="120" fill="#6366F1" fill-opacity="0.09"/>
+
+  <!-- Decorative Node Network (Right Side) -->
+  <g opacity="0.65">
+    <line x1="880" y1="72" x2="980" y2="115" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="980" y1="115" x2="1090" y2="68" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="980" y1="115" x2="1055" y2="185" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="880" y1="175" x2="980" y2="115" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1.5"/>
+    <line x1="880" y1="175" x2="1055" y2="185" stroke="#818CF8" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="880" cy="72" r="5" fill="#22D3EE"/>
+    <circle cx="980" cy="115" r="7" fill="#818CF8"/>
+    <circle cx="1090" cy="68" r="5" fill="#34D399"/>
+    <circle cx="1055" cy="185" r="6" fill="#22D3EE"/>
+    <circle cx="880" cy="175" r="4" fill="#818CF8"/>
+  </g>
+
+  <!-- Terminal Pill -->
+  <rect x="64" y="42" width="312" height="30" rx="15" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35"/>
+  <circle cx="84" cy="57" r="4.5" fill="#34D399"/>
+  <text x="98" y="61" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">muzzamil@ai-systems:~/architecture</text>
+
+  <!-- Name & Title -->
+  <text x="64" y="124" fill="url(#accent)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">Muzzamil Ahmed Khan</text>
+  <text x="64" y="162" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="600">Senior Full Stack AI Engineer  •  Platform, Agentic AI &amp; DevOps</text>
+
+  <!-- Stack Summary Strip -->
+  <text x="64" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">8+ Years  |  Python / FastAPI  •  TypeScript / React / Next.js  •  LangGraph / MCP / Ollama  •  Docker / Linux / CI/CD</text>
+</svg>
