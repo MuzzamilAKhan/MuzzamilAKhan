@@ -2,7 +2,7 @@
 
 [Typing SVG](https://www.google.com/search?q=https%3A%2F%2Fgit.io%2Ftyping-svg)
 
-[Portfolio](https://www.google.com/search?q=https%3A%2F%2Fmuzzamilakhan.github.io) [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fmuzzamil-ahmed-khan-026533216)  
+[Portfolio]([https://www.google.com/search?q=https%3A%2F%2Fmuzzamilakhan.github.io](https://muzzamilakhan.github.io/)) [LinkedIn]([https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fmuzzamil-ahmed-khan-026533216](https://linkedin.com/in/muzzamil-ahmed-khan-026533216))  
 
 ### 👨‍💻 About Me
 
